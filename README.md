@@ -2,7 +2,7 @@
 
 **The fastest, most intuitive way to track your finances using voice.**
 
-> **👉 [WATCH THE 5-MINUTE PITCH AND DEMO VIDEO HERE](LINK)**
+> **[Try the live app](https://echomoney.vercel.app)**
 
 Echo is an end-to-end multimodal finance intelligence pipeline that transforms raw voice input into structured financial records in under 2 seconds. By combining local processing with high-performance cloud inference, Echo eliminates the friction of manual expense tracking.
 
@@ -66,7 +66,7 @@ Echo uses a sophisticated **2-Layer Processing Pipeline** to balance speed and i
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/echo.git
+   git clone https://github.com/kunal-shetty/echo.git
    cd echo
    ```
 2. Install dependencies:
